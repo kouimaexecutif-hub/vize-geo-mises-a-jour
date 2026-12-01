@@ -1,7 +1,7 @@
 {
- "version": "2026.11.21.1352",
+ "version": "2026.12.01.2332",
  "moteur": 1,
- "paquet": "app-2026.11.21.1352.paquet",
- "sha256": "70bd65cebcc553f6df15c0ba80b0b7eee62995b966ae3f5b516883dbc33d0fe7",
- "taille": 2965159
+ "paquet": "app-2026.12.01.2332.paquet",
+ "sha256": "cb0bd6883d5ec8e6d91e757e6064270b137146ef1ae704ba94346895a441f4a1",
+ "taille": 2971257
 }
