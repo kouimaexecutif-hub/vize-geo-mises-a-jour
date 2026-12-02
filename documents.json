@@ -1,13 +1,13 @@
 {
  "manuel": {
-  "version": "2026.11.21.1354",
-  "paquet": "doc-manuel-2026.11.21.1354.paquet",
-  "sha256": "879c8f331f60b78e7465a1e350f214968dbeeefb4dccf3263c1c3693abc73f14",
-  "taille": 9899172,
-  "pages": 174,
+  "version": "2026.12.02.0114",
+  "paquet": "doc-manuel-2026.12.02.0114.paquet",
+  "sha256": "9c18ab207ec24e0c59a6c871ae041698238269899077a41fd59f27e4f4afccb3",
+  "taille": 9940435,
+  "pages": 175,
   "titre": "Manuel de formation",
-  "date": "2026-11-21",
-  "source": "5c1c4308c08e2a460c80a81ae5699984fd1053e56df62b1a71d28aeff8b667c6"
+  "date": "2026-12-02",
+  "source": "49ec864e2e2855fc9f770b3e0d0587be1f81c36ac96867d9200c8b53ad52bc55"
  },
  "presentation": {
   "version": "2026.11.21.0047",
