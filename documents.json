@@ -10,13 +10,13 @@
   "source": "49ec864e2e2855fc9f770b3e0d0587be1f81c36ac96867d9200c8b53ad52bc55"
  },
  "presentation": {
-  "version": "2026.11.21.0047",
-  "paquet": "doc-presentation-2026.11.21.0047.paquet",
-  "sha256": "44f7686316f668f6094dc3130d632d4978536f3bc57b4885552513edc9b2eec9",
-  "taille": 9118838,
-  "pages": 59,
+  "version": "2026.12.02.1108",
+  "paquet": "doc-presentation-2026.12.02.1108.paquet",
+  "sha256": "37b268653ab7655cf220dad3552dcbf98c0c96fd562e251b93c8281e0f29214e",
+  "taille": 9690331,
+  "pages": 61,
   "titre": "Présentation de ViZé Géo",
-  "date": "2026-11-21",
-  "source": "b6e11c171b1fbcf75ab5d1e531def52ddae7b056497e17d5fc77cead8e69601b"
+  "date": "2026-12-02",
+  "source": "adc1dc61715c409c725ad20c6906f2fd0f3db7c9dc05ec0f68b5f25ab3b0533e"
  }
 }
